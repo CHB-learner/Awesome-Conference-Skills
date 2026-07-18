@@ -1,5 +1,7 @@
 # Awesome-Conference-Skills
 
+![Awesome Conference Skills：AI 原生学术会议技能库](assets/awesome-conference-skills-readme-hero.png)
+
 面向 CS/AI 学术会议的语料驱动 Agent Skills，帮助研究者进行选会判断、论文结构规划、实验与证据审计、复现准备和投稿前风险识别。
 
 
