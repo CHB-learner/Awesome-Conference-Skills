@@ -1,0 +1,18 @@
+{
+  "generated_by": "tools/generate_conference_skill.py",
+  "generated_at": "2026-07-18T02:43:25Z",
+  "venue": "USENIX-Sec",
+  "skill_name": "usenix-sec-skill",
+  "input_root_alias": "PymupdfResults",
+  "output_root": "skills",
+  "all_paper_count": 1424,
+  "selected_paper_count": 437,
+  "selected_year": 2025,
+  "latest_year_only": true,
+  "sample_size_requested": 12,
+  "sample_size_used": 8,
+  "generation_mode": "api_assisted",
+  "api_model_used": "deepseek-v4-flash",
+  "api_note": "Patterns generated from sampled paper cards using an OpenAI-compatible API.",
+  "contains_secret": false
+}
